@@ -8340,6 +8340,31 @@ date	name	value
 2026-10-30	Conservative	33624.324
 2026-10-31	Conservative	33624.324
 2026-11-01	Conservative	33624.324
+2026-11-02	Conservative	33597.6512
+2026-11-03	Conservative	33645.0154
+2026-11-04	Conservative	33687.3079
+2026-11-05	Conservative	33686.9495
+2026-11-06	Conservative	33676.6406
+2026-11-07	Conservative	33676.6406
+2026-11-08	Conservative	33676.6406
+2026-11-09	Conservative	33788.3301
+2026-11-10	Conservative	33857.3689
+2026-11-11	Conservative	33911.2474
+2026-11-12	Conservative	33897.4103
+2026-11-13	Conservative	33840.5456
+2026-11-14	Conservative	33840.5456
+2026-11-15	Conservative	33840.5456
+2026-11-16	Conservative	33742.3441
+2026-11-17	Conservative	33632.0971
+2026-11-18	Conservative	33633.1261
+2026-11-19	Conservative	33624.1494
+2026-11-20	Conservative	33428.5365
+2026-11-21	Conservative	33428.5365
+2026-11-22	Conservative	33428.5365
+2026-11-23	Conservative	33597.6144
+2026-11-24	Conservative	33700.7499
+2026-11-25	Conservative	33686.2972
+2026-11-26	Conservative	33699.3442
 2004-01-01	Conservative Balanced	10000.0
 2004-01-02	Conservative Balanced	9989.3259
 2004-01-03	Conservative Balanced	9989.3259
@@ -16681,6 +16706,31 @@ date	name	value
 2026-10-30	Conservative Balanced	42015.9904
 2026-10-31	Conservative Balanced	42015.9904
 2026-11-01	Conservative Balanced	42015.9904
+2026-11-02	Conservative Balanced	41947.7935
+2026-11-03	Conservative Balanced	42030.7629
+2026-11-04	Conservative Balanced	42101.8061
+2026-11-05	Conservative Balanced	42071.1982
+2026-11-06	Conservative Balanced	42049.2826
+2026-11-07	Conservative Balanced	42049.2826
+2026-11-08	Conservative Balanced	42049.2826
+2026-11-09	Conservative Balanced	42264.7183
+2026-11-10	Conservative Balanced	42405.895
+2026-11-11	Conservative Balanced	42540.5772
+2026-11-12	Conservative Balanced	42532.0649
+2026-11-13	Conservative Balanced	42447.5283
+2026-11-14	Conservative Balanced	42447.5283
+2026-11-15	Conservative Balanced	42447.5283
+2026-11-16	Conservative Balanced	42255.9178
+2026-11-17	Conservative Balanced	42016.5308
+2026-11-18	Conservative Balanced	41969.1957
+2026-11-19	Conservative Balanced	41849.0608
+2026-11-20	Conservative Balanced	41434.178
+2026-11-21	Conservative Balanced	41434.178
+2026-11-22	Conservative Balanced	41434.178
+2026-11-23	Conservative Balanced	41770.4061
+2026-11-24	Conservative Balanced	41932.1833
+2026-11-25	Conservative Balanced	41892.6668
+2026-11-26	Conservative Balanced	41930.2827
 2004-01-01	Balanced	10000.0
 2004-01-02	Balanced	9991.3554
 2004-01-03	Balanced	9991.3554
@@ -25022,6 +25072,31 @@ date	name	value
 2026-10-30	Balanced	57616.0373
 2026-10-31	Balanced	57616.0373
 2026-11-01	Balanced	57616.0373
+2026-11-02	Balanced	57469.6572
+2026-11-03	Balanced	57608.0775
+2026-11-04	Balanced	57741.4374
+2026-11-05	Balanced	57638.9028
+2026-11-06	Balanced	57578.1238
+2026-11-07	Balanced	57578.1238
+2026-11-08	Balanced	57578.1238
+2026-11-09	Balanced	57980.7649
+2026-11-10	Balanced	58235.8607
+2026-11-11	Balanced	58510.2023
+2026-11-12	Balanced	58502.1091
+2026-11-13	Balanced	58354.3949
+2026-11-14	Balanced	58354.3949
+2026-11-15	Balanced	58354.3949
+2026-11-16	Balanced	57993.9274
+2026-11-17	Balanced	57528.9243
+2026-11-18	Balanced	57391.7223
+2026-11-19	Balanced	57066.9272
+2026-11-20	Balanced	56259.1015
+2026-11-21	Balanced	56259.1015
+2026-11-22	Balanced	56259.1015
+2026-11-23	Balanced	56889.3749
+2026-11-24	Balanced	57154.4671
+2026-11-25	Balanced	57058.3715
+2026-11-26	Balanced	57167.9232
 2007-12-31	Sustainable Balanced	10000.0
 2008-01-01	Sustainable Balanced	9999.47
 2008-01-02	Sustainable Balanced	9987.16
@@ -31903,6 +31978,31 @@ date	name	value
 2026-10-30	Sustainable Balanced	32294.01
 2026-10-31	Sustainable Balanced	32294.01
 2026-11-01	Sustainable Balanced	32294.01
+2026-11-02	Sustainable Balanced	32240.18
+2026-11-03	Sustainable Balanced	32349.66
+2026-11-04	Sustainable Balanced	32448.74
+2026-11-05	Sustainable Balanced	32406.23
+2026-11-06	Sustainable Balanced	32399.5
+2026-11-07	Sustainable Balanced	32399.5
+2026-11-08	Sustainable Balanced	32399.5
+2026-11-09	Sustainable Balanced	32638.13
+2026-11-10	Sustainable Balanced	32774.18
+2026-11-11	Sustainable Balanced	32921.56
+2026-11-12	Sustainable Balanced	32912.7
+2026-11-13	Sustainable Balanced	32832.4
+2026-11-14	Sustainable Balanced	32832.4
+2026-11-15	Sustainable Balanced	32832.4
+2026-11-16	Sustainable Balanced	32631.85
+2026-11-17	Sustainable Balanced	32347.84
+2026-11-18	Sustainable Balanced	32288.92
+2026-11-19	Sustainable Balanced	32083.2
+2026-11-20	Sustainable Balanced	31600.69
+2026-11-21	Sustainable Balanced	31600.69
+2026-11-22	Sustainable Balanced	31600.69
+2026-11-23	Sustainable Balanced	32003.7
+2026-11-24	Sustainable Balanced	32146.83
+2026-11-25	Sustainable Balanced	32096.3
+2026-11-26	Sustainable Balanced	32142.85
 2004-01-01	Growth	10000.0
 2004-01-02	Growth	9994.4704
 2004-01-03	Growth	9994.4704
@@ -40244,6 +40344,31 @@ date	name	value
 2026-10-30	Growth	66793.5899
 2026-10-31	Growth	66793.5899
 2026-11-01	Growth	66793.5899
+2026-11-02	Growth	66579.7922
+2026-11-03	Growth	66776.4639
+2026-11-04	Growth	66962.7631
+2026-11-05	Growth	66778.2601
+2026-11-06	Growth	66696.3723
+2026-11-07	Growth	66696.3723
+2026-11-08	Growth	66696.3723
+2026-11-09	Growth	67274.6236
+2026-11-10	Growth	67656.3793
+2026-11-11	Growth	68066.3644
+2026-11-12	Growth	68068.0902
+2026-11-13	Growth	67876.6223
+2026-11-14	Growth	67876.6223
+2026-11-15	Growth	67876.6223
+2026-11-16	Growth	67346.7025
+2026-11-17	Growth	66663.5995
+2026-11-18	Growth	66445.8132
+2026-11-19	Growth	65926.2481
+2026-11-20	Growth	64727.5161
+2026-11-21	Growth	64727.5161
+2026-11-22	Growth	64727.5161
+2026-11-23	Growth	65653.2447
+2026-11-24	Growth	66010.9888
+2026-11-25	Growth	65878.6035
+2026-11-26	Growth	66003.3019
 2004-01-01	High Growth	10000.0
 2004-01-02	High Growth	9996.6
 2004-01-03	High Growth	9996.6
@@ -48585,6 +48710,31 @@ date	name	value
 2026-10-30	High Growth	77388.0667
 2026-10-31	High Growth	77388.0667
 2026-11-01	High Growth	77388.0667
+2026-11-02	High Growth	77099.6466
+2026-11-03	High Growth	77351.026
+2026-11-04	High Growth	77609.8651
+2026-11-05	High Growth	77309.6348
+2026-11-06	High Growth	77188.7325
+2026-11-07	High Growth	77188.7325
+2026-11-08	High Growth	77188.7325
+2026-11-09	High Growth	77999.7893
+2026-11-10	High Growth	78490.2671
+2026-11-11	High Growth	79060.4614
+2026-11-12	High Growth	79059.4166
+2026-11-13	High Growth	78823.6584
+2026-11-14	High Growth	78823.6584
+2026-11-15	High Growth	78823.6584
+2026-11-16	High Growth	78111.2195
+2026-11-17	High Growth	77189.8715
+2026-11-18	High Growth	76884.023
+2026-11-19	High Growth	76138.6801
+2026-11-20	High Growth	74507.1628
+2026-11-21	High Growth	74507.1628
+2026-11-22	High Growth	74507.1628
+2026-11-23	High Growth	75769.1132
+2026-11-24	High Growth	76227.6461
+2026-11-25	High Growth	76019.8503
+2026-11-26	High Growth	76206.655
 2004-01-01	Sustainable High Growth	10000.0
 2004-01-02	Sustainable High Growth	9996.5012
 2004-01-03	Sustainable High Growth	9996.5012
@@ -56926,6 +57076,31 @@ date	name	value
 2026-10-30	Sustainable High Growth	61734.4286
 2026-10-31	Sustainable High Growth	61734.4286
 2026-11-01	Sustainable High Growth	61734.4286
+2026-11-02	Sustainable High Growth	61578.715
+2026-11-03	Sustainable High Growth	61858.4885
+2026-11-04	Sustainable High Growth	62146.9447
+2026-11-05	Sustainable High Growth	61899.164
+2026-11-06	Sustainable High Growth	61878.2354
+2026-11-07	Sustainable High Growth	61878.2354
+2026-11-08	Sustainable High Growth	61878.2354
+2026-11-09	Sustainable High Growth	62546.6839
+2026-11-10	Sustainable High Growth	62911.0506
+2026-11-11	Sustainable High Growth	63329.5659
+2026-11-12	Sustainable High Growth	63315.8089
+2026-11-13	Sustainable High Growth	63115.4723
+2026-11-14	Sustainable High Growth	63115.4723
+2026-11-15	Sustainable High Growth	63115.4723
+2026-11-16	Sustainable High Growth	62552.39
+2026-11-17	Sustainable High Growth	61781.4056
+2026-11-18	Sustainable High Growth	61598.3979
+2026-11-19	Sustainable High Growth	60970.3319
+2026-11-20	Sustainable High Growth	59599.1892
+2026-11-21	Sustainable High Growth	59599.1892
+2026-11-22	Sustainable High Growth	59599.1892
+2026-11-23	Sustainable High Growth	60741.602
+2026-11-24	Sustainable High Growth	61072.7213
+2026-11-25	Sustainable High Growth	60916.4673
+2026-11-26	Sustainable High Growth	61031.249
 2004-01-01	Cash	10000.0
 2004-01-02	Cash	10001.3085
 2004-01-03	Cash	10002.6265
@@ -65267,6 +65442,31 @@ date	name	value
 2026-10-30	Cash	20592.2071
 2026-10-31	Cash	20594.663
 2026-11-01	Cash	20597.1188
+2026-11-02	Cash	20599.6505
+2026-11-03	Cash	20602.1063
+2026-11-04	Cash	20605.0268
+2026-11-05	Cash	20607.6533
+2026-11-06	Cash	20610.2893
+2026-11-07	Cash	20612.8589
+2026-11-08	Cash	20615.4285
+2026-11-09	Cash	20618.093
+2026-11-10	Cash	20620.9565
+2026-11-11	Cash	20623.6115
+2026-11-12	Cash	20626.2759
+2026-11-13	Cash	20628.9309
+2026-11-14	Cash	20631.5005
+2026-11-15	Cash	20634.0796
+2026-11-16	Cash	20638.2137
+2026-11-17	Cash	20641.0773
+2026-11-18	Cash	20643.7417
+2026-11-19	Cash	20646.3967
+2026-11-20	Cash	20649.0611
+2026-11-21	Cash	20651.6402
+2026-11-22	Cash	20654.2099
+2026-11-23	Cash	20656.8743
+2026-11-24	Cash	20659.7284
+2026-11-25	Cash	20662.3928
+2026-11-26	Cash	20665.0667
 2008-06-30	Australian Bond	10000.0
 2008-07-01	Australian Bond	9997.63
 2008-07-02	Australian Bond	9985.24
@@ -71966,6 +72166,31 @@ date	name	value
 2026-10-30	Australian Bond	18475.33
 2026-10-31	Australian Bond	18475.33
 2026-11-01	Australian Bond	18475.33
+2026-11-02	Australian Bond	18466.48
+2026-11-03	Australian Bond	18509.65
+2026-11-04	Australian Bond	18512.87
+2026-11-05	Australian Bond	18579.62
+2026-11-06	Australian Bond	18600.09
+2026-11-07	Australian Bond	18600.09
+2026-11-08	Australian Bond	18600.09
+2026-11-09	Australian Bond	18596.54
+2026-11-10	Australian Bond	18615.8
+2026-11-11	Australian Bond	18574.79
+2026-11-12	Australian Bond	18579.63
+2026-11-13	Australian Bond	18513.66
+2026-11-14	Australian Bond	18513.66
+2026-11-15	Australian Bond	18513.66
+2026-11-16	Australian Bond	18509.9
+2026-11-17	Australian Bond	18518.0
+2026-11-18	Australian Bond	18566.86
+2026-11-19	Australian Bond	18675.21
+2026-11-20	Australian Bond	18682.35
+2026-11-21	Australian Bond	18682.35
+2026-11-22	Australian Bond	18682.35
+2026-11-23	Australian Bond	18714.28
+2026-11-24	Australian Bond	18769.11
+2026-11-25	Australian Bond	18787.7
+2026-11-26	Australian Bond	18787.9
 2014-08-31	Australian Income	10000.0
 2014-09-01	Australian Income	10001.78
 2014-09-02	Australian Income	10001.38
@@ -76412,6 +76637,31 @@ date	name	value
 2026-10-30	Australian Income	14362.17
 2026-10-31	Australian Income	14362.17
 2026-11-01	Australian Income	14362.17
+2026-11-02	Australian Income	14373.26
+2026-11-03	Australian Income	14364.05
+2026-11-04	Australian Income	14367.58
+2026-11-05	Australian Income	14363.93
+2026-11-06	Australian Income	14359.26
+2026-11-07	Australian Income	14359.26
+2026-11-08	Australian Income	14359.26
+2026-11-09	Australian Income	14353.04
+2026-11-10	Australian Income	14351.49
+2026-11-11	Australian Income	14375.42
+2026-11-12	Australian Income	14366.4
+2026-11-13	Australian Income	14376.55
+2026-11-14	Australian Income	14376.55
+2026-11-15	Australian Income	14376.55
+2026-11-16	Australian Income	14381.14
+2026-11-17	Australian Income	14377.12
+2026-11-18	Australian Income	14370.24
+2026-11-19	Australian Income	14392.86
+2026-11-20	Australian Income	14385.35
+2026-11-21	Australian Income	14385.35
+2026-11-22	Australian Income	14385.35
+2026-11-23	Australian Income	14399.95
+2026-11-24	Australian Income	14383.87
+2026-11-25	Australian Income	14375.99
+2026-11-26	Australian Income	14389.42
 2008-06-30	Listed Property	10000.0
 2008-07-01	Listed Property	9728.54
 2008-07-02	Listed Property	9724.9
@@ -83111,6 +83361,31 @@ date	name	value
 2026-10-30	Listed Property	27264.44
 2026-10-31	Listed Property	27264.44
 2026-11-01	Listed Property	27264.44
+2026-11-02	Listed Property	27356.91
+2026-11-03	Listed Property	27772.68
+2026-11-04	Listed Property	27890.12
+2026-11-05	Listed Property	28261.6
+2026-11-06	Listed Property	28209.44
+2026-11-07	Listed Property	28209.44
+2026-11-08	Listed Property	28209.44
+2026-11-09	Listed Property	28171.54
+2026-11-10	Listed Property	28489.47
+2026-11-11	Listed Property	28508.91
+2026-11-12	Listed Property	28594.74
+2026-11-13	Listed Property	28447.36
+2026-11-14	Listed Property	28447.36
+2026-11-15	Listed Property	28447.36
+2026-11-16	Listed Property	28576.39
+2026-11-17	Listed Property	28380.19
+2026-11-18	Listed Property	28348.8
+2026-11-19	Listed Property	28149.09
+2026-11-20	Listed Property	27867.92
+2026-11-21	Listed Property	27867.92
+2026-11-22	Listed Property	27867.92
+2026-11-23	Listed Property	27892.97
+2026-11-24	Listed Property	28285.45
+2026-11-25	Listed Property	28521.41
+2026-11-26	Listed Property	28460.1
 2008-06-30	Australian Shares	10000.0
 2008-07-01	Australian Shares	9869.07
 2008-07-02	Australian Shares	9792.92
@@ -89810,6 +90085,31 @@ date	name	value
 2026-10-30	Australian Shares	39571.41
 2026-10-31	Australian Shares	39571.41
 2026-11-01	Australian Shares	39571.41
+2026-11-02	Australian Shares	39356.84
+2026-11-03	Australian Shares	39574.52
+2026-11-04	Australian Shares	39227.76
+2026-11-05	Australian Shares	40235.2
+2026-11-06	Australian Shares	40014.99
+2026-11-07	Australian Shares	40014.99
+2026-11-08	Australian Shares	40014.99
+2026-11-09	Australian Shares	40025.78
+2026-11-10	Australian Shares	40477.05
+2026-11-11	Australian Shares	40630.42
+2026-11-12	Australian Shares	40623.79
+2026-11-13	Australian Shares	40317.9
+2026-11-14	Australian Shares	40317.9
+2026-11-15	Australian Shares	40317.9
+2026-11-16	Australian Shares	40157.37
+2026-11-17	Australian Shares	39504.69
+2026-11-18	Australian Shares	39178.47
+2026-11-19	Australian Shares	38773.64
+2026-11-20	Australian Shares	38176.02
+2026-11-21	Australian Shares	38176.02
+2026-11-22	Australian Shares	38176.02
+2026-11-23	Australian Shares	38073.33
+2026-11-24	Australian Shares	38663.64
+2026-11-25	Australian Shares	38530.36
+2026-11-26	Australian Shares	38752.52
 2008-06-30	International Shares	10000.0
 2008-07-01	International Shares	9977.1
 2008-07-02	International Shares	9784.73
@@ -96509,6 +96809,31 @@ date	name	value
 2026-10-30	International Shares	54826.85
 2026-10-31	International Shares	54826.85
 2026-11-01	International Shares	54826.85
+2026-11-02	International Shares	54673.45
+2026-11-03	International Shares	54878.83
+2026-11-04	International Shares	55382.78
+2026-11-05	International Shares	54138.05
+2026-11-06	International Shares	54272.43
+2026-11-07	International Shares	54272.43
+2026-11-08	International Shares	54272.43
+2026-11-09	International Shares	55206.16
+2026-11-10	International Shares	55515.25
+2026-11-11	International Shares	56102.55
+2026-11-12	International Shares	56202.21
+2026-11-13	International Shares	56198.98
+2026-11-14	International Shares	56198.98
+2026-11-15	International Shares	56198.98
+2026-11-16	International Shares	55499.25
+2026-11-17	International Shares	54969.61
+2026-11-18	International Shares	54865.69
+2026-11-19	International Shares	54336.57
+2026-11-20	International Shares	52843.41
+2026-11-21	International Shares	52843.41
+2026-11-22	International Shares	52843.41
+2026-11-23	International Shares	54529.77
+2026-11-24	International Shares	54532.33
+2026-11-25	International Shares	54473.61
+2026-11-26	International Shares	54384.92
 2012-04-20	Global Environmental Opportunities	10000.0
 2012-04-21	Global Environmental Opportunities	10000.0
 2012-04-22	Global Environmental Opportunities	10000.0
@@ -101818,6 +102143,31 @@ date	name	value
 2026-10-30	Global Environmental Opportunities	37818.6
 2026-10-31	Global Environmental Opportunities	37818.6
 2026-11-01	Global Environmental Opportunities	37818.6
+2026-11-02	Global Environmental Opportunities	37675.91
+2026-11-03	Global Environmental Opportunities	37983.26
+2026-11-04	Global Environmental Opportunities	38090.56
+2026-11-05	Global Environmental Opportunities	36975.59
+2026-11-06	Global Environmental Opportunities	37234.85
+2026-11-07	Global Environmental Opportunities	37234.85
+2026-11-08	Global Environmental Opportunities	37234.85
+2026-11-09	Global Environmental Opportunities	37753.02
+2026-11-10	Global Environmental Opportunities	37758.49
+2026-11-11	Global Environmental Opportunities	38169.63
+2026-11-12	Global Environmental Opportunities	38236.17
+2026-11-13	Global Environmental Opportunities	37923.3
+2026-11-14	Global Environmental Opportunities	37923.3
+2026-11-15	Global Environmental Opportunities	37923.3
+2026-11-16	Global Environmental Opportunities	37427.09
+2026-11-17	Global Environmental Opportunities	37119.83
+2026-11-18	Global Environmental Opportunities	37118.75
+2026-11-19	Global Environmental Opportunities	36689.36
+2026-11-20	Global Environmental Opportunities	35574.93
+2026-11-21	Global Environmental Opportunities	35574.93
+2026-11-22	Global Environmental Opportunities	35574.93
+2026-11-23	Global Environmental Opportunities	37028.77
+2026-11-24	Global Environmental Opportunities	36636.29
+2026-11-25	Global Environmental Opportunities	36641.67
+2026-11-26	Global Environmental Opportunities	36645.52
 2012-04-20	Australian Dividend Income	10000.0
 2012-04-21	Australian Dividend Income	10000.0
 2012-04-22	Australian Dividend Income	10000.0
@@ -107127,6 +107477,31 @@ date	name	value
 2026-10-30	Australian Dividend Income	42736.7
 2026-10-31	Australian Dividend Income	42736.7
 2026-11-01	Australian Dividend Income	42736.7
+2026-11-02	Australian Dividend Income	42626.31
+2026-11-03	Australian Dividend Income	42987.13
+2026-11-04	Australian Dividend Income	42887.39
+2026-11-05	Australian Dividend Income	43214.97
+2026-11-06	Australian Dividend Income	43367.58
+2026-11-07	Australian Dividend Income	43367.58
+2026-11-08	Australian Dividend Income	43367.58
+2026-11-09	Australian Dividend Income	43015.59
+2026-11-10	Australian Dividend Income	43397.2
+2026-11-11	Australian Dividend Income	43435.17
+2026-11-12	Australian Dividend Income	43707.37
+2026-11-13	Australian Dividend Income	43582.16
+2026-11-14	Australian Dividend Income	43582.16
+2026-11-15	Australian Dividend Income	43582.16
+2026-11-16	Australian Dividend Income	43686.65
+2026-11-17	Australian Dividend Income	43319.35
+2026-11-18	Australian Dividend Income	43126.4
+2026-11-19	Australian Dividend Income	43045.2
+2026-11-20	Australian Dividend Income	42641.57
+2026-11-21	Australian Dividend Income	42641.57
+2026-11-22	Australian Dividend Income	42641.57
+2026-11-23	Australian Dividend Income	42369.63
+2026-11-24	Australian Dividend Income	43052.92
+2026-11-25	Australian Dividend Income	43125.6
+2026-11-26	Australian Dividend Income	43033.8
 2012-04-20	Global Companies in Asia	10000.0
 2012-04-21	Global Companies in Asia	10000.0
 2012-04-22	Global Companies in Asia	10000.0
@@ -112436,3 +112811,28 @@ date	name	value
 2026-10-30	Global Companies in Asia	58616.58
 2026-10-31	Global Companies in Asia	58616.58
 2026-11-01	Global Companies in Asia	58616.58
+2026-11-02	Global Companies in Asia	58491.93
+2026-11-03	Global Companies in Asia	58876.75
+2026-11-04	Global Companies in Asia	59553.84
+2026-11-05	Global Companies in Asia	57785.87
+2026-11-06	Global Companies in Asia	58009.13
+2026-11-07	Global Companies in Asia	58009.13
+2026-11-08	Global Companies in Asia	58009.13
+2026-11-09	Global Companies in Asia	59125.02
+2026-11-10	Global Companies in Asia	59492.35
+2026-11-11	Global Companies in Asia	60108.39
+2026-11-12	Global Companies in Asia	60278.43
+2026-11-13	Global Companies in Asia	60203.07
+2026-11-14	Global Companies in Asia	60203.07
+2026-11-15	Global Companies in Asia	60203.07
+2026-11-16	Global Companies in Asia	59335.21
+2026-11-17	Global Companies in Asia	58748.14
+2026-11-18	Global Companies in Asia	58776.2
+2026-11-19	Global Companies in Asia	58005.23
+2026-11-20	Global Companies in Asia	56101.96
+2026-11-21	Global Companies in Asia	56101.96
+2026-11-22	Global Companies in Asia	56101.96
+2026-11-23	Global Companies in Asia	58238.17
+2026-11-24	Global Companies in Asia	58039.32
+2026-11-25	Global Companies in Asia	57852.0
+2026-11-26	Global Companies in Asia	57692.7

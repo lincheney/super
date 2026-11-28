@@ -853,6 +853,30 @@ date	name	value
 2026-10-30T00:00:00	High Growth Pool	2.883060
 2026-10-31T00:00:00	High Growth Pool	2.883060
 2026-11-01T00:00:00	High Growth Pool	2.883060
+2026-11-02T00:00:00	High Growth Pool	2.879530
+2026-11-03T00:00:00	High Growth Pool	2.885110
+2026-11-04T00:00:00	High Growth Pool	2.889560
+2026-11-05T00:00:00	High Growth Pool	2.891850
+2026-11-06T00:00:00	High Growth Pool	2.890050
+2026-11-07T00:00:00	High Growth Pool	2.890050
+2026-11-08T00:00:00	High Growth Pool	2.890050
+2026-11-09T00:00:00	High Growth Pool	2.907040
+2026-11-10T00:00:00	High Growth Pool	2.922800
+2026-11-11T00:00:00	High Growth Pool	2.935300
+2026-11-12T00:00:00	High Growth Pool	2.935470
+2026-11-13T00:00:00	High Growth Pool	2.929480
+2026-11-14T00:00:00	High Growth Pool	2.929480
+2026-11-15T00:00:00	High Growth Pool	2.929480
+2026-11-16T00:00:00	High Growth Pool	2.914730
+2026-11-17T00:00:00	High Growth Pool	2.890220
+2026-11-18T00:00:00	High Growth Pool	2.883960
+2026-11-19T00:00:00	High Growth Pool	2.866550
+2026-11-20T00:00:00	High Growth Pool	2.828730
+2026-11-21T00:00:00	High Growth Pool	2.828730
+2026-11-22T00:00:00	High Growth Pool	2.828730
+2026-11-23T00:00:00	High Growth Pool	2.857200
+2026-11-24T00:00:00	High Growth Pool	2.872470
+2026-11-25T00:00:00	High Growth Pool	2.869910
 2013-10-03T00:00:00	Balanced Pool	1.000000
 2013-10-04T00:00:00	Balanced Pool	0.998770
 2013-10-05T00:00:00	Balanced Pool	0.998770
@@ -5631,6 +5655,30 @@ date	name	value
 2026-10-30T00:00:00	Balanced Pool	2.819460
 2026-10-31T00:00:00	Balanced Pool	2.819460
 2026-11-01T00:00:00	Balanced Pool	2.819460
+2026-11-02T00:00:00	Balanced Pool	2.817500
+2026-11-03T00:00:00	Balanced Pool	2.821970
+2026-11-04T00:00:00	Balanced Pool	2.825990
+2026-11-05T00:00:00	Balanced Pool	2.830400
+2026-11-06T00:00:00	Balanced Pool	2.829390
+2026-11-07T00:00:00	Balanced Pool	2.829390
+2026-11-08T00:00:00	Balanced Pool	2.829390
+2026-11-09T00:00:00	Balanced Pool	2.842330
+2026-11-10T00:00:00	Balanced Pool	2.854370
+2026-11-11T00:00:00	Balanced Pool	2.863000
+2026-11-12T00:00:00	Balanced Pool	2.862800
+2026-11-13T00:00:00	Balanced Pool	2.856900
+2026-11-14T00:00:00	Balanced Pool	2.856900
+2026-11-15T00:00:00	Balanced Pool	2.856900
+2026-11-16T00:00:00	Balanced Pool	2.845880
+2026-11-17T00:00:00	Balanced Pool	2.826770
+2026-11-18T00:00:00	Balanced Pool	2.822970
+2026-11-19T00:00:00	Balanced Pool	2.811040
+2026-11-20T00:00:00	Balanced Pool	2.782990
+2026-11-21T00:00:00	Balanced Pool	2.782990
+2026-11-22T00:00:00	Balanced Pool	2.782990
+2026-11-23T00:00:00	Balanced Pool	2.805170
+2026-11-24T00:00:00	Balanced Pool	2.818270
+2026-11-25T00:00:00	Balanced Pool	2.817140
 2013-10-03T00:00:00	Cash Pool	1.000000
 2013-10-04T00:00:00	Cash Pool	1.000080
 2013-10-05T00:00:00	Cash Pool	1.000080
@@ -10409,6 +10457,30 @@ date	name	value
 2026-10-30T00:00:00	Cash Pool	1.327490
 2026-10-31T00:00:00	Cash Pool	1.327490
 2026-11-01T00:00:00	Cash Pool	1.327490
+2026-11-02T00:00:00	Cash Pool	1.327970
+2026-11-03T00:00:00	Cash Pool	1.328130
+2026-11-04T00:00:00	Cash Pool	1.328290
+2026-11-05T00:00:00	Cash Pool	1.328460
+2026-11-06T00:00:00	Cash Pool	1.328630
+2026-11-07T00:00:00	Cash Pool	1.328630
+2026-11-08T00:00:00	Cash Pool	1.328630
+2026-11-09T00:00:00	Cash Pool	1.329130
+2026-11-10T00:00:00	Cash Pool	1.329300
+2026-11-11T00:00:00	Cash Pool	1.329470
+2026-11-12T00:00:00	Cash Pool	1.329630
+2026-11-13T00:00:00	Cash Pool	1.329800
+2026-11-14T00:00:00	Cash Pool	1.329800
+2026-11-15T00:00:00	Cash Pool	1.329800
+2026-11-16T00:00:00	Cash Pool	1.330300
+2026-11-17T00:00:00	Cash Pool	1.330470
+2026-11-18T00:00:00	Cash Pool	1.330640
+2026-11-19T00:00:00	Cash Pool	1.330800
+2026-11-20T00:00:00	Cash Pool	1.330980
+2026-11-21T00:00:00	Cash Pool	1.330980
+2026-11-22T00:00:00	Cash Pool	1.330980
+2026-11-23T00:00:00	Cash Pool	1.331480
+2026-11-24T00:00:00	Cash Pool	1.331640
+2026-11-25T00:00:00	Cash Pool	1.331820
 2002-10-24T00:00:00	High Growth	0.946020
 2002-10-25T00:00:00	High Growth	0.945390
 2002-10-26T00:00:00	High Growth	0.946020
@@ -19184,6 +19256,30 @@ date	name	value
 2026-10-30T00:00:00	High Growth	6.516810
 2026-10-31T00:00:00	High Growth	6.516810
 2026-11-01T00:00:00	High Growth	6.516810
+2026-11-02T00:00:00	High Growth	6.508830
+2026-11-03T00:00:00	High Growth	6.521450
+2026-11-04T00:00:00	High Growth	6.531530
+2026-11-05T00:00:00	High Growth	6.536710
+2026-11-06T00:00:00	High Growth	6.532620
+2026-11-07T00:00:00	High Growth	6.532620
+2026-11-08T00:00:00	High Growth	6.532620
+2026-11-09T00:00:00	High Growth	6.571100
+2026-11-10T00:00:00	High Growth	6.606660
+2026-11-11T00:00:00	High Growth	6.634950
+2026-11-12T00:00:00	High Growth	6.635330
+2026-11-13T00:00:00	High Growth	6.621760
+2026-11-14T00:00:00	High Growth	6.621760
+2026-11-15T00:00:00	High Growth	6.621760
+2026-11-16T00:00:00	High Growth	6.588400
+2026-11-17T00:00:00	High Growth	6.532930
+2026-11-18T00:00:00	High Growth	6.518760
+2026-11-19T00:00:00	High Growth	6.479350
+2026-11-20T00:00:00	High Growth	6.393740
+2026-11-21T00:00:00	High Growth	6.393740
+2026-11-22T00:00:00	High Growth	6.393740
+2026-11-23T00:00:00	High Growth	6.458190
+2026-11-24T00:00:00	High Growth	6.492770
+2026-11-25T00:00:00	High Growth	6.486980
 2002-08-03T00:00:00	Balanced	0.961150
 2002-08-04T00:00:00	Balanced	0.961150
 2002-08-05T00:00:00	Balanced	0.000000
@@ -28041,6 +28137,30 @@ date	name	value
 2026-10-30T00:00:00	Balanced	5.937350
 2026-10-31T00:00:00	Balanced	5.937350
 2026-11-01T00:00:00	Balanced	5.937350
+2026-11-02T00:00:00	Balanced	5.933230
+2026-11-03T00:00:00	Balanced	5.942630
+2026-11-04T00:00:00	Balanced	5.951100
+2026-11-05T00:00:00	Balanced	5.960380
+2026-11-06T00:00:00	Balanced	5.958260
+2026-11-07T00:00:00	Balanced	5.958260
+2026-11-08T00:00:00	Balanced	5.958260
+2026-11-09T00:00:00	Balanced	5.985490
+2026-11-10T00:00:00	Balanced	6.010870
+2026-11-11T00:00:00	Balanced	6.029040
+2026-11-12T00:00:00	Balanced	6.028620
+2026-11-13T00:00:00	Balanced	6.016190
+2026-11-14T00:00:00	Balanced	6.016190
+2026-11-15T00:00:00	Balanced	6.016190
+2026-11-16T00:00:00	Balanced	5.992990
+2026-11-17T00:00:00	Balanced	5.952780
+2026-11-18T00:00:00	Balanced	5.944780
+2026-11-19T00:00:00	Balanced	5.919660
+2026-11-20T00:00:00	Balanced	5.860600
+2026-11-21T00:00:00	Balanced	5.860600
+2026-11-22T00:00:00	Balanced	5.860600
+2026-11-23T00:00:00	Balanced	5.907300
+2026-11-24T00:00:00	Balanced	5.934920
+2026-11-25T00:00:00	Balanced	5.932560
 2002-10-25T00:00:00	Conservative-Balanced	0.999150
 2002-10-26T00:00:00	Conservative-Balanced	0.999150
 2002-10-27T00:00:00	Conservative-Balanced	0.999150
@@ -36815,6 +36935,30 @@ date	name	value
 2026-10-30T00:00:00	Conservative-Balanced	4.366160
 2026-10-31T00:00:00	Conservative-Balanced	4.366160
 2026-11-01T00:00:00	Conservative-Balanced	4.366160
+2026-11-02T00:00:00	Conservative-Balanced	4.365570
+2026-11-03T00:00:00	Conservative-Balanced	4.370520
+2026-11-04T00:00:00	Conservative-Balanced	4.376600
+2026-11-05T00:00:00	Conservative-Balanced	4.384690
+2026-11-06T00:00:00	Conservative-Balanced	4.384760
+2026-11-07T00:00:00	Conservative-Balanced	4.384760
+2026-11-08T00:00:00	Conservative-Balanced	4.384760
+2026-11-09T00:00:00	Conservative-Balanced	4.398630
+2026-11-10T00:00:00	Conservative-Balanced	4.410590
+2026-11-11T00:00:00	Conservative-Balanced	4.417840
+2026-11-12T00:00:00	Conservative-Balanced	4.416840
+2026-11-13T00:00:00	Conservative-Balanced	4.407680
+2026-11-14T00:00:00	Conservative-Balanced	4.407680
+2026-11-15T00:00:00	Conservative-Balanced	4.407680
+2026-11-16T00:00:00	Conservative-Balanced	4.396440
+2026-11-17T00:00:00	Conservative-Balanced	4.375810
+2026-11-18T00:00:00	Conservative-Balanced	4.373680
+2026-11-19T00:00:00	Conservative-Balanced	4.363890
+2026-11-20T00:00:00	Conservative-Balanced	4.336010
+2026-11-21T00:00:00	Conservative-Balanced	4.336010
+2026-11-22T00:00:00	Conservative-Balanced	4.336010
+2026-11-23T00:00:00	Conservative-Balanced	4.361160
+2026-11-24T00:00:00	Conservative-Balanced	4.376820
+2026-11-25T00:00:00	Conservative-Balanced	4.377370
 2002-10-25T00:00:00	Conservative	1.000020
 2002-10-26T00:00:00	Conservative	1.000020
 2002-10-27T00:00:00	Conservative	1.000020
@@ -45589,6 +45733,30 @@ date	name	value
 2026-10-30T00:00:00	Conservative	3.696950
 2026-10-31T00:00:00	Conservative	3.696950
 2026-11-01T00:00:00	Conservative	3.696950
+2026-11-02T00:00:00	Conservative	3.698050
+2026-11-03T00:00:00	Conservative	3.700680
+2026-11-04T00:00:00	Conservative	3.704990
+2026-11-05T00:00:00	Conservative	3.713280
+2026-11-06T00:00:00	Conservative	3.714720
+2026-11-07T00:00:00	Conservative	3.714720
+2026-11-08T00:00:00	Conservative	3.714720
+2026-11-09T00:00:00	Conservative	3.719930
+2026-11-10T00:00:00	Conservative	3.724440
+2026-11-11T00:00:00	Conservative	3.725130
+2026-11-12T00:00:00	Conservative	3.724570
+2026-11-13T00:00:00	Conservative	3.717800
+2026-11-14T00:00:00	Conservative	3.717800
+2026-11-15T00:00:00	Conservative	3.717800
+2026-11-16T00:00:00	Conservative	3.714390
+2026-11-17T00:00:00	Conservative	3.706370
+2026-11-18T00:00:00	Conservative	3.707970
+2026-11-19T00:00:00	Conservative	3.707950
+2026-11-20T00:00:00	Conservative	3.699530
+2026-11-21T00:00:00	Conservative	3.699530
+2026-11-22T00:00:00	Conservative	3.699530
+2026-11-23T00:00:00	Conservative	3.710820
+2026-11-24T00:00:00	Conservative	3.719080
+2026-11-25T00:00:00	Conservative	3.721430
 1998-01-27T00:00:00	Balanced Risk-Adjusted	1.000000
 1998-01-28T00:00:00	Balanced Risk-Adjusted	1.000000
 1998-01-29T00:00:00	Balanced Risk-Adjusted	1.000000
@@ -56094,6 +56262,30 @@ date	name	value
 2026-10-30T00:00:00	Balanced Risk-Adjusted	6.557600
 2026-10-31T00:00:00	Balanced Risk-Adjusted	6.557600
 2026-11-01T00:00:00	Balanced Risk-Adjusted	6.557600
+2026-11-02T00:00:00	Balanced Risk-Adjusted	6.554950
+2026-11-03T00:00:00	Balanced Risk-Adjusted	6.566120
+2026-11-04T00:00:00	Balanced Risk-Adjusted	6.574230
+2026-11-05T00:00:00	Balanced Risk-Adjusted	6.594170
+2026-11-06T00:00:00	Balanced Risk-Adjusted	6.596150
+2026-11-07T00:00:00	Balanced Risk-Adjusted	6.596150
+2026-11-08T00:00:00	Balanced Risk-Adjusted	6.596150
+2026-11-09T00:00:00	Balanced Risk-Adjusted	6.618700
+2026-11-10T00:00:00	Balanced Risk-Adjusted	6.642980
+2026-11-11T00:00:00	Balanced Risk-Adjusted	6.655050
+2026-11-12T00:00:00	Balanced Risk-Adjusted	6.654460
+2026-11-13T00:00:00	Balanced Risk-Adjusted	6.636810
+2026-11-14T00:00:00	Balanced Risk-Adjusted	6.636810
+2026-11-15T00:00:00	Balanced Risk-Adjusted	6.636810
+2026-11-16T00:00:00	Balanced Risk-Adjusted	6.616720
+2026-11-17T00:00:00	Balanced Risk-Adjusted	6.579150
+2026-11-18T00:00:00	Balanced Risk-Adjusted	6.576020
+2026-11-19T00:00:00	Balanced Risk-Adjusted	6.559780
+2026-11-20T00:00:00	Balanced Risk-Adjusted	6.511040
+2026-11-21T00:00:00	Balanced Risk-Adjusted	6.511040
+2026-11-22T00:00:00	Balanced Risk-Adjusted	6.511040
+2026-11-23T00:00:00	Balanced Risk-Adjusted	6.555750
+2026-11-24T00:00:00	Balanced Risk-Adjusted	6.587440
+2026-11-25T00:00:00	Balanced Risk-Adjusted	6.590380
 2002-10-25T00:00:00	Socially Conscious Balanced	0.997550
 2002-10-26T00:00:00	Socially Conscious Balanced	0.997550
 2002-10-27T00:00:00	Socially Conscious Balanced	0.997550
@@ -64868,6 +65060,30 @@ date	name	value
 2026-10-30T00:00:00	Socially Conscious Balanced	5.241160
 2026-10-31T00:00:00	Socially Conscious Balanced	5.241160
 2026-11-01T00:00:00	Socially Conscious Balanced	5.241160
+2026-11-02T00:00:00	Socially Conscious Balanced	5.239090
+2026-11-03T00:00:00	Socially Conscious Balanced	5.248340
+2026-11-04T00:00:00	Socially Conscious Balanced	5.260010
+2026-11-05T00:00:00	Socially Conscious Balanced	5.258050
+2026-11-06T00:00:00	Socially Conscious Balanced	5.256900
+2026-11-07T00:00:00	Socially Conscious Balanced	5.256900
+2026-11-08T00:00:00	Socially Conscious Balanced	5.256900
+2026-11-09T00:00:00	Socially Conscious Balanced	5.283120
+2026-11-10T00:00:00	Socially Conscious Balanced	5.302920
+2026-11-11T00:00:00	Socially Conscious Balanced	5.324010
+2026-11-12T00:00:00	Socially Conscious Balanced	5.324600
+2026-11-13T00:00:00	Socially Conscious Balanced	5.309200
+2026-11-14T00:00:00	Socially Conscious Balanced	5.309200
+2026-11-15T00:00:00	Socially Conscious Balanced	5.309200
+2026-11-16T00:00:00	Socially Conscious Balanced	5.287870
+2026-11-17T00:00:00	Socially Conscious Balanced	5.252120
+2026-11-18T00:00:00	Socially Conscious Balanced	5.246400
+2026-11-19T00:00:00	Socially Conscious Balanced	5.223050
+2026-11-20T00:00:00	Socially Conscious Balanced	5.164620
+2026-11-21T00:00:00	Socially Conscious Balanced	5.164620
+2026-11-22T00:00:00	Socially Conscious Balanced	5.164620
+2026-11-23T00:00:00	Socially Conscious Balanced	5.206710
+2026-11-24T00:00:00	Socially Conscious Balanced	5.225830
+2026-11-25T00:00:00	Socially Conscious Balanced	5.223230
 2024-07-01T00:00:00	High Growth Index	0.998300
 2024-07-02T00:00:00	High Growth Index	0.998300
 2024-07-03T00:00:00	High Growth Index	0.998900
@@ -65722,6 +65938,30 @@ date	name	value
 2026-10-30T00:00:00	High Growth Index	1.260650
 2026-10-31T00:00:00	High Growth Index	1.260650
 2026-11-01T00:00:00	High Growth Index	1.260650
+2026-11-02T00:00:00	High Growth Index	1.257390
+2026-11-03T00:00:00	High Growth Index	1.260180
+2026-11-04T00:00:00	High Growth Index	1.264240
+2026-11-05T00:00:00	High Growth Index	1.261300
+2026-11-06T00:00:00	High Growth Index	1.259360
+2026-11-07T00:00:00	High Growth Index	1.259360
+2026-11-08T00:00:00	High Growth Index	1.259360
+2026-11-09T00:00:00	High Growth Index	1.270890
+2026-11-10T00:00:00	High Growth Index	1.278720
+2026-11-11T00:00:00	High Growth Index	1.287050
+2026-11-12T00:00:00	High Growth Index	1.286500
+2026-11-13T00:00:00	High Growth Index	1.282360
+2026-11-14T00:00:00	High Growth Index	1.282360
+2026-11-15T00:00:00	High Growth Index	1.282360
+2026-11-16T00:00:00	High Growth Index	1.271530
+2026-11-17T00:00:00	High Growth Index	1.257040
+2026-11-18T00:00:00	High Growth Index	1.252680
+2026-11-19T00:00:00	High Growth Index	1.240440
+2026-11-20T00:00:00	High Growth Index	1.215930
+2026-11-21T00:00:00	High Growth Index	1.215930
+2026-11-22T00:00:00	High Growth Index	1.215930
+2026-11-23T00:00:00	High Growth Index	1.234820
+2026-11-24T00:00:00	High Growth Index	1.243120
+2026-11-25T00:00:00	High Growth Index	1.240360
 2002-10-25T00:00:00	Balanced Index	1.001360
 2002-10-26T00:00:00	Balanced Index	1.001360
 2002-10-27T00:00:00	Balanced Index	1.001360
@@ -74496,6 +74736,30 @@ date	name	value
 2026-10-30T00:00:00	Balanced Index	5.500670
 2026-10-31T00:00:00	Balanced Index	5.500670
 2026-11-01T00:00:00	Balanced Index	5.500670
+2026-11-02T00:00:00	Balanced Index	5.489710
+2026-11-03T00:00:00	Balanced Index	5.499440
+2026-11-04T00:00:00	Balanced Index	5.516170
+2026-11-05T00:00:00	Balanced Index	5.507040
+2026-11-06T00:00:00	Balanced Index	5.500290
+2026-11-07T00:00:00	Balanced Index	5.500290
+2026-11-08T00:00:00	Balanced Index	5.500290
+2026-11-09T00:00:00	Balanced Index	5.542560
+2026-11-10T00:00:00	Balanced Index	5.568720
+2026-11-11T00:00:00	Balanced Index	5.597540
+2026-11-12T00:00:00	Balanced Index	5.599150
+2026-11-13T00:00:00	Balanced Index	5.581880
+2026-11-14T00:00:00	Balanced Index	5.581880
+2026-11-15T00:00:00	Balanced Index	5.581880
+2026-11-16T00:00:00	Balanced Index	5.543090
+2026-11-17T00:00:00	Balanced Index	5.491210
+2026-11-18T00:00:00	Balanced Index	5.477100
+2026-11-19T00:00:00	Balanced Index	5.434790
+2026-11-20T00:00:00	Balanced Index	5.349100
+2026-11-21T00:00:00	Balanced Index	5.349100
+2026-11-22T00:00:00	Balanced Index	5.349100
+2026-11-23T00:00:00	Balanced Index	5.418600
+2026-11-24T00:00:00	Balanced Index	5.449440
+2026-11-25T00:00:00	Balanced Index	5.440710
 2006-01-03T00:00:00	Australian Shares Index	0.999000
 2006-01-04T00:00:00	Australian Shares Index	0.997890
 2006-01-05T00:00:00	Australian Shares Index	0.997890
@@ -82104,6 +82368,30 @@ date	name	value
 2026-10-30T00:00:00	Australian Shares Index	4.457260
 2026-10-31T00:00:00	Australian Shares Index	4.457260
 2026-11-01T00:00:00	Australian Shares Index	4.457260
+2026-11-02T00:00:00	Australian Shares Index	4.434550
+2026-11-03T00:00:00	Australian Shares Index	4.447330
+2026-11-04T00:00:00	Australian Shares Index	4.424720
+2026-11-05T00:00:00	Australian Shares Index	4.534720
+2026-11-06T00:00:00	Australian Shares Index	4.512680
+2026-11-07T00:00:00	Australian Shares Index	4.512680
+2026-11-08T00:00:00	Australian Shares Index	4.512680
+2026-11-09T00:00:00	Australian Shares Index	4.517860
+2026-11-10T00:00:00	Australian Shares Index	4.569080
+2026-11-11T00:00:00	Australian Shares Index	4.581140
+2026-11-12T00:00:00	Australian Shares Index	4.581840
+2026-11-13T00:00:00	Australian Shares Index	4.551930
+2026-11-14T00:00:00	Australian Shares Index	4.551930
+2026-11-15T00:00:00	Australian Shares Index	4.551930
+2026-11-16T00:00:00	Australian Shares Index	4.535500
+2026-11-17T00:00:00	Australian Shares Index	4.463370
+2026-11-18T00:00:00	Australian Shares Index	4.435020
+2026-11-19T00:00:00	Australian Shares Index	4.392950
+2026-11-20T00:00:00	Australian Shares Index	4.329690
+2026-11-21T00:00:00	Australian Shares Index	4.329690
+2026-11-22T00:00:00	Australian Shares Index	4.329690
+2026-11-23T00:00:00	Australian Shares Index	4.319960
+2026-11-24T00:00:00	Australian Shares Index	4.390720
+2026-11-25T00:00:00	Australian Shares Index	4.374410
 2002-10-25T00:00:00	International Shares Hedged Index	1.000910
 2002-10-26T00:00:00	International Shares Hedged Index	1.000910
 2002-10-27T00:00:00	International Shares Hedged Index	1.000910
@@ -90878,6 +91166,30 @@ date	name	value
 2026-10-30T00:00:00	International Shares Hedged Index	9.272210
 2026-10-31T00:00:00	International Shares Hedged Index	9.272210
 2026-11-01T00:00:00	International Shares Hedged Index	9.272210
+2026-11-02T00:00:00	International Shares Hedged Index	9.247030
+2026-11-03T00:00:00	International Shares Hedged Index	9.245980
+2026-11-04T00:00:00	International Shares Hedged Index	9.359940
+2026-11-05T00:00:00	International Shares Hedged Index	9.096430
+2026-11-06T00:00:00	International Shares Hedged Index	9.050260
+2026-11-07T00:00:00	International Shares Hedged Index	9.050260
+2026-11-08T00:00:00	International Shares Hedged Index	9.050260
+2026-11-09T00:00:00	International Shares Hedged Index	9.232130
+2026-11-10T00:00:00	International Shares Hedged Index	9.240640
+2026-11-11T00:00:00	International Shares Hedged Index	9.349710
+2026-11-12T00:00:00	International Shares Hedged Index	9.332210
+2026-11-13T00:00:00	International Shares Hedged Index	9.306390
+2026-11-14T00:00:00	International Shares Hedged Index	9.306390
+2026-11-15T00:00:00	International Shares Hedged Index	9.306390
+2026-11-16T00:00:00	International Shares Hedged Index	9.154010
+2026-11-17T00:00:00	International Shares Hedged Index	9.048070
+2026-11-18T00:00:00	International Shares Hedged Index	9.014820
+2026-11-19T00:00:00	International Shares Hedged Index	8.875330
+2026-11-20T00:00:00	International Shares Hedged Index	8.582550
+2026-11-21T00:00:00	International Shares Hedged Index	8.582550
+2026-11-22T00:00:00	International Shares Hedged Index	8.582550
+2026-11-23T00:00:00	International Shares Hedged Index	8.866790
+2026-11-24T00:00:00	International Shares Hedged Index	8.876660
+2026-11-25T00:00:00	International Shares Hedged Index	8.822090
 2002-10-24T00:00:00	International Shares Unhedged Index	0.717280
 2002-10-25T00:00:00	International Shares Unhedged Index	0.723820
 2002-10-26T00:00:00	International Shares Unhedged Index	0.723820
@@ -99653,6 +99965,30 @@ date	name	value
 2026-10-30T00:00:00	International Shares Unhedged Index	4.943920
 2026-10-31T00:00:00	International Shares Unhedged Index	4.943920
 2026-11-01T00:00:00	International Shares Unhedged Index	4.943920
+2026-11-02T00:00:00	International Shares Unhedged Index	4.943620
+2026-11-03T00:00:00	International Shares Unhedged Index	4.965070
+2026-11-04T00:00:00	International Shares Unhedged Index	5.006730
+2026-11-05T00:00:00	International Shares Unhedged Index	4.899980
+2026-11-06T00:00:00	International Shares Unhedged Index	4.926530
+2026-11-07T00:00:00	International Shares Unhedged Index	4.926530
+2026-11-08T00:00:00	International Shares Unhedged Index	4.926530
+2026-11-09T00:00:00	International Shares Unhedged Index	5.004060
+2026-11-10T00:00:00	International Shares Unhedged Index	5.035590
+2026-11-11T00:00:00	International Shares Unhedged Index	5.091670
+2026-11-12T00:00:00	International Shares Unhedged Index	5.116320
+2026-11-13T00:00:00	International Shares Unhedged Index	5.122440
+2026-11-14T00:00:00	International Shares Unhedged Index	5.122440
+2026-11-15T00:00:00	International Shares Unhedged Index	5.122440
+2026-11-16T00:00:00	International Shares Unhedged Index	5.059480
+2026-11-17T00:00:00	International Shares Unhedged Index	5.012960
+2026-11-18T00:00:00	International Shares Unhedged Index	5.007660
+2026-11-19T00:00:00	International Shares Unhedged Index	4.956490
+2026-11-20T00:00:00	International Shares Unhedged Index	4.828030
+2026-11-21T00:00:00	International Shares Unhedged Index	4.828030
+2026-11-22T00:00:00	International Shares Unhedged Index	4.828030
+2026-11-23T00:00:00	International Shares Unhedged Index	4.989620
+2026-11-24T00:00:00	International Shares Unhedged Index	4.988990
+2026-11-25T00:00:00	International Shares Unhedged Index	4.998460
 2002-10-25T00:00:00	Listed Property Index	1.001030
 2002-10-26T00:00:00	Listed Property Index	1.001030
 2002-10-27T00:00:00	Listed Property Index	1.001030
@@ -108427,6 +108763,30 @@ date	name	value
 2026-10-30T00:00:00	Listed Property Index	4.166870
 2026-10-31T00:00:00	Listed Property Index	4.166870
 2026-11-01T00:00:00	Listed Property Index	4.166870
+2026-11-02T00:00:00	Listed Property Index	4.206600
+2026-11-03T00:00:00	Listed Property Index	4.212200
+2026-11-04T00:00:00	Listed Property Index	4.303210
+2026-11-05T00:00:00	Listed Property Index	4.262950
+2026-11-06T00:00:00	Listed Property Index	4.250060
+2026-11-07T00:00:00	Listed Property Index	4.250060
+2026-11-08T00:00:00	Listed Property Index	4.250060
+2026-11-09T00:00:00	Listed Property Index	4.303850
+2026-11-10T00:00:00	Listed Property Index	4.299950
+2026-11-11T00:00:00	Listed Property Index	4.292550
+2026-11-12T00:00:00	Listed Property Index	4.278910
+2026-11-13T00:00:00	Listed Property Index	4.273680
+2026-11-14T00:00:00	Listed Property Index	4.273680
+2026-11-15T00:00:00	Listed Property Index	4.273680
+2026-11-16T00:00:00	Listed Property Index	4.273660
+2026-11-17T00:00:00	Listed Property Index	4.239680
+2026-11-18T00:00:00	Listed Property Index	4.246650
+2026-11-19T00:00:00	Listed Property Index	4.189730
+2026-11-20T00:00:00	Listed Property Index	4.145690
+2026-11-21T00:00:00	Listed Property Index	4.145690
+2026-11-22T00:00:00	Listed Property Index	4.145690
+2026-11-23T00:00:00	Listed Property Index	4.192680
+2026-11-24T00:00:00	Listed Property Index	4.225480
+2026-11-25T00:00:00	Listed Property Index	4.256790
 2017-09-29T00:00:00	Unlisted Assets	1.000000
 2017-09-30T00:00:00	Unlisted Assets	1.000000
 2017-10-01T00:00:00	Unlisted Assets	1.000000
@@ -111748,6 +112108,30 @@ date	name	value
 2026-10-30T00:00:00	Unlisted Assets	1.994630
 2026-10-31T00:00:00	Unlisted Assets	1.994630
 2026-11-01T00:00:00	Unlisted Assets	1.994630
+2026-11-02T00:00:00	Unlisted Assets	1.995400
+2026-11-03T00:00:00	Unlisted Assets	1.995590
+2026-11-04T00:00:00	Unlisted Assets	1.996470
+2026-11-05T00:00:00	Unlisted Assets	1.997130
+2026-11-06T00:00:00	Unlisted Assets	1.997020
+2026-11-07T00:00:00	Unlisted Assets	1.997020
+2026-11-08T00:00:00	Unlisted Assets	1.997020
+2026-11-09T00:00:00	Unlisted Assets	1.997320
+2026-11-10T00:00:00	Unlisted Assets	1.997960
+2026-11-11T00:00:00	Unlisted Assets	1.998020
+2026-11-12T00:00:00	Unlisted Assets	1.997990
+2026-11-13T00:00:00	Unlisted Assets	1.998460
+2026-11-14T00:00:00	Unlisted Assets	1.998460
+2026-11-15T00:00:00	Unlisted Assets	1.998460
+2026-11-16T00:00:00	Unlisted Assets	2.000030
+2026-11-17T00:00:00	Unlisted Assets	2.000410
+2026-11-18T00:00:00	Unlisted Assets	2.000970
+2026-11-19T00:00:00	Unlisted Assets	2.001790
+2026-11-20T00:00:00	Unlisted Assets	2.001700
+2026-11-21T00:00:00	Unlisted Assets	2.001700
+2026-11-22T00:00:00	Unlisted Assets	2.001700
+2026-11-23T00:00:00	Unlisted Assets	2.003190
+2026-11-24T00:00:00	Unlisted Assets	2.003070
+2026-11-25T00:00:00	Unlisted Assets	2.003390
 2002-10-24T00:00:00	Bonds Index	1.086630
 2002-10-25T00:00:00	Bonds Index	1.090780
 2002-10-26T00:00:00	Bonds Index	1.090780
@@ -120523,6 +120907,30 @@ date	name	value
 2026-10-30T00:00:00	Bonds Index	2.933320
 2026-10-31T00:00:00	Bonds Index	2.933320
 2026-11-01T00:00:00	Bonds Index	2.933320
+2026-11-02T00:00:00	Bonds Index	2.934740
+2026-11-03T00:00:00	Bonds Index	2.936410
+2026-11-04T00:00:00	Bonds Index	2.940180
+2026-11-05T00:00:00	Bonds Index	2.947950
+2026-11-06T00:00:00	Bonds Index	2.950320
+2026-11-07T00:00:00	Bonds Index	2.950320
+2026-11-08T00:00:00	Bonds Index	2.950320
+2026-11-09T00:00:00	Bonds Index	2.950320
+2026-11-10T00:00:00	Bonds Index	2.947200
+2026-11-11T00:00:00	Bonds Index	2.942270
+2026-11-12T00:00:00	Bonds Index	2.939640
+2026-11-13T00:00:00	Bonds Index	2.932080
+2026-11-14T00:00:00	Bonds Index	2.932080
+2026-11-15T00:00:00	Bonds Index	2.932080
+2026-11-16T00:00:00	Bonds Index	2.932860
+2026-11-17T00:00:00	Bonds Index	2.933340
+2026-11-18T00:00:00	Bonds Index	2.938510
+2026-11-19T00:00:00	Bonds Index	2.947280
+2026-11-20T00:00:00	Bonds Index	2.953880
+2026-11-21T00:00:00	Bonds Index	2.953880
+2026-11-22T00:00:00	Bonds Index	2.953880
+2026-11-23T00:00:00	Bonds Index	2.957720
+2026-11-24T00:00:00	Bonds Index	2.962320
+2026-11-25T00:00:00	Bonds Index	2.966640
 2002-10-24T00:00:00	Cash	1.055270
 2002-10-25T00:00:00	Cash	1.054960
 2002-10-26T00:00:00	Cash	1.054960
@@ -129298,3 +129706,27 @@ date	name	value
 2026-10-30T00:00:00	Cash	2.349260
 2026-10-31T00:00:00	Cash	2.349260
 2026-11-01T00:00:00	Cash	2.349260
+2026-11-02T00:00:00	Cash	2.350110
+2026-11-03T00:00:00	Cash	2.350390
+2026-11-04T00:00:00	Cash	2.350690
+2026-11-05T00:00:00	Cash	2.350980
+2026-11-06T00:00:00	Cash	2.351290
+2026-11-07T00:00:00	Cash	2.351290
+2026-11-08T00:00:00	Cash	2.351290
+2026-11-09T00:00:00	Cash	2.352170
+2026-11-10T00:00:00	Cash	2.352470
+2026-11-11T00:00:00	Cash	2.352760
+2026-11-12T00:00:00	Cash	2.353060
+2026-11-13T00:00:00	Cash	2.353350
+2026-11-14T00:00:00	Cash	2.353350
+2026-11-15T00:00:00	Cash	2.353350
+2026-11-16T00:00:00	Cash	2.354240
+2026-11-17T00:00:00	Cash	2.354530
+2026-11-18T00:00:00	Cash	2.354840
+2026-11-19T00:00:00	Cash	2.355120
+2026-11-20T00:00:00	Cash	2.355430
+2026-11-21T00:00:00	Cash	2.355430
+2026-11-22T00:00:00	Cash	2.355430
+2026-11-23T00:00:00	Cash	2.356310
+2026-11-24T00:00:00	Cash	2.356610
+2026-11-25T00:00:00	Cash	2.356920
